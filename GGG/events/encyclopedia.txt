@@ -1428,6 +1428,195 @@ country_event = {
 #### SPECIES TRIGGERS #####
 
 
+country_event = { ####### Coneheads
+	id = 50519
+	title = "EVTNAME50519"
+	desc = "EVTDESC50519"
+	#picture = "faiths"
+	
+	trigger = {
+		NOT = {
+			has_country_flag = studied_or_gig
+			has_global_flag = conehead_traders
+			political_reform = all_voting_pops
+			political_reform = self_rule
+			political_reform = thralldom_outlawed
+		}
+		NOT = {
+			is_culture_group = mhorish_group
+		}
+		#NOT = {
+		#	capital_scope = {
+		#		continent = europe
+		#	}
+		#}
+		invention = darwinism
+		any_owned_province = {
+			continent = europe
+			any_pop = {
+				OR = {
+					is_culture_group = mhorish_group
+				}
+		
+			}
+		}
+		
+		
+	
+	}
+	
+	mean_time_to_happen = {
+		months = 40
+	}
+	
+	option = {
+		name  = "Seems a bit macabre, doesn't it, minister?"
+		prestige = 5
+		set_country_flag = studied_or_gig
+		set_global_flag = conehead_traders
+		
+		random_pop = {
+			limit = {
+				is_culture_group = mhorish_group
+				location ={
+					continent = europe
+				}
+			}
+			reduce_pop = 0.98
+			militancy = 7
+		
+		}
+		
+		random_pop = {
+			limit = {
+				is_primary_culture = yes
+				type = soldiers
+			}
+			money = 1000
+		
+		}
+		
+		encylopedia_updated = {}
+	
+	}
+	
+	
+	
+}
+
+
+country_event = { ####### Azuroid Discovery
+	id = 50518
+	title = "EVTNAME50518"
+	desc = "EVTDESC50518"
+	#picture = "faiths"
+	
+	trigger = {
+		NOT = {
+			has_country_flag = studied_azur_bio
+			has_global_flag = azuroid_camoflage
+		}
+		NOT = {
+			is_culture_group = jeznpoian_group
+		}
+		invention = darwinism
+		any_owned_province = {
+			continent = europe
+			any_pop = {
+				OR = {
+					is_culture_group = jeznpoian_group
+				}
+		
+			}
+		}
+		
+		
+	
+	}
+	
+	mean_time_to_happen = {
+		months = 40
+	}
+	
+	option = {
+		name  = "Curious. We ought to have a policy of burning some vegetation."
+		prestige = 5
+		set_country_flag = studied_azur_bio
+		set_global_flag = azuroid_camoflage
+		
+		any_pop = {
+			limit = {
+				is_culture_group = jeznpoian_group
+				militancy = 5
+				location ={
+					terrain = jungle
+				}
+			}
+			militancy = -2
+		
+		}
+		
+		encylopedia_updated = {}
+	
+	}
+	
+	
+	
+}
+
+
+country_event = { ####### Bafinoid Minus
+	id = 50517
+	title = "EVTNAME50517"
+	desc = "EVTDESC50517"
+	#picture = "faiths"
+	
+	trigger = {
+		NOT = {
+			has_country_flag = studied_baf_min
+			has_global_flag = obs_on_baf
+		}
+		NOT = {
+			is_culture_group = mromen_group
+		}
+		NOT = {
+			capital_scope = {
+				continent = europe
+			}
+		}
+		invention = darwinism
+		any_owned_province = {
+			continent = europe
+			any_pop = {
+				OR = {
+					is_culture_group = mromen_group
+				}
+		
+			}
+		}
+		
+		
+	
+	}
+	
+	mean_time_to_happen = {
+		months = 40
+	}
+	
+	option = {
+		name  = "Hurrah for science!"
+		prestige = 5
+		set_country_flag = studied_baf_min
+		set_global_flag = obs_on_baf
+		
+		encylopedia_updated = {}
+	
+	}
+	
+	
+	
+}
+
 country_event = { ####### Corpuloids
 	id = 50492
 	title = "EVTNAME50492"
