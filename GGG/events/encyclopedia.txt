@@ -1428,6 +1428,112 @@ country_event = {
 #### SPECIES TRIGGERS #####
 
 
+country_event = { ####### dentailoids_discovery
+	id = 50521
+	title = "EVTNAME50521"
+	desc = "EVTDESC50521"
+	#picture = "faiths"
+	
+	trigger = {
+		NOT = {
+			has_country_flag =studied_dents
+			has_global_flag = dentaloid_studies
+		}
+		NOT = {
+			OR = {
+				is_culture_group = hrusaan_group
+			}
+		}
+		invention = darwinism
+		any_owned_province = {
+			continent = europe
+			any_pop = {
+				OR = {
+					is_culture_group = hrusaan_group
+				}
+		
+			}
+		}
+		
+		
+	
+	}
+	
+	mean_time_to_happen = {
+		months = 40
+	}
+	
+	option = {
+		name  = "How fascinating."
+		prestige = 5
+		set_country_flag = studied_dents
+		set_global_flag = dentailoid_studies
+		
+		
+		encylopedia_updated = {}
+	
+	}
+	
+	
+	
+}
+
+
+country_event = { ####### or_in discovery
+	id = 50520
+	title = "EVTNAME50520"
+	desc = "EVTDESC50520"
+	#picture = "faiths"
+	
+	trigger = {
+		NOT = {
+			has_country_flag = studied_or_insels
+			has_global_flag = covergent_evolution
+		}
+		NOT = {
+			OR = {
+				is_culture_group = tuqqikian_group 
+				is_culture_group = zagkhan_group
+				is_culture_group = mjhman_group
+			}
+		}
+		invention = darwinism
+		any_owned_province = {
+			continent = oceania
+			any_pop = {
+				OR = {
+					is_culture_group = tuqqikian_group 
+					is_culture_group = zagkhan_group
+					is_culture_group = mjhman_group
+				}
+		
+			}
+		}
+		
+		
+	
+	}
+	
+	mean_time_to_happen = {
+		months = 40
+	}
+	
+	option = {
+		name  = "How fascinating."
+		prestige = 5
+		set_country_flag = studied_or_insels
+		set_global_flag = covergent_evolution
+		
+		
+		encylopedia_updated = {}
+	
+	}
+	
+	
+	
+}
+
+
 country_event = { ####### Coneheads
 	id = 50519
 	title = "EVTNAME50519"
