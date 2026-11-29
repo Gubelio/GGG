@@ -53,7 +53,7 @@ country_event = {
     id = 50024 
     title = "EVTNAME50024" #Fund a filibuster
     desc = "EVTDESC50024"
-    #picture = "Socialism"
+    picture = "bafozh"
   
 	is_triggered_only = yes
 
@@ -114,7 +114,7 @@ country_event = {
     id = 50025 #Filibuster Succeeds
     title = "EVTNAME50025"
     desc = "EVTDESC50025"
-    #picture = "Socialism"
+    picture = "anuvo_battle"
     
 	is_triggered_only = yes
 
@@ -161,7 +161,7 @@ country_event = {
     id = 50027 
     title = "EVTNAME50027" #Treacherous Adventurer
     desc = "EVTDESC50027"
-    #picture = "Socialism"
+    picture = "gashdzii_noble"
     
 	is_triggered_only = yes
 
@@ -206,9 +206,9 @@ country_event = {
     }
 }
 
-#########################
-###### PANNING ON THE GULF ####
-#########################
+###########################
+### PANNING ON THE GULF ###
+###########################
 
 country_event = { 
     id = 50462
@@ -502,7 +502,7 @@ country_event = {
     id = 50028
     title = "EVTNAME50028" #demand a concession from unciv
     desc = "EVTDESC50028" 
-    #picture = "south_american_native"
+    picture = "anuvo_battle"
 
     trigger = {
 		civilized = yes
@@ -628,7 +628,7 @@ country_event = {
     id = 50029
     title = "EVTNAME50029" # establish protectorate
     desc = "EVTDESC50029"     
-	#picture = "south_american_native"
+    picture = "anuvo_battle"
 	
     trigger = {
         year = 1318
@@ -841,7 +841,7 @@ country_event = { #Occupy sithuchi desert 3
 country_event = {
     title = "EVTNAME50040" ##### annex a sphereling unciv
     desc = "EVTDESC50040"
-    #picture = "Celebration"
+    picture = "chinese_palace_event"
 
     id = 50040
 
@@ -942,7 +942,7 @@ country_event = {
 country_event = {
     title = "EVTNAME50041" ##### ultimatum to unciv
     desc = "EVTDESC50041"
-    #picture = "Celebration"
+    picture = "chinese_palace_event"
 
     id = 50041
 
@@ -983,7 +983,7 @@ country_event = {
 country_event = {
     title = "EVTNAME50042" ##### back to great power: refusal
     desc = "EVTDESC50042"
-    #picture = "empty_island_huggins_st_helena"
+    picture = "chinese_palace_event"
 
     id = 50042
 

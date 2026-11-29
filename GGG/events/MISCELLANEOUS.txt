@@ -10,7 +10,7 @@ country_event = {
 
     title = "EVTNAME50000" #Reactionary revolution
     desc = "EVTDESC50000"
-    #picture = "???"
+    picture = "yoker_types"
 
     option = {
         name = "EVT50000OPTA"
@@ -105,7 +105,7 @@ country_event = {
 
     title = "EVTNAME50001" #Theocratist revolution
     desc = "EVTDESC50001"
-    #picture = "???"
+    picture = "yoker_types"
 
     option = {
         name = "EVT50001OPTA"
@@ -200,7 +200,7 @@ country_event = {
 
     title = "EVTNAME50002" #free yokers revolution
     desc = "EVTDESC50002"
-    #picture = "???"
+    picture = "yoker_types"
 
     option = {
         name = "EVT50002OPTA"
@@ -588,7 +588,7 @@ country_event = { #MOBILIZATION DURING PEACE TIME PUNISHMENT
     id = 50007
     title = "EVTNAME50007"
     desc = "EVTDESC50007"
-    #picture = "conscription_marching"
+    picture = "gozomedes_great_army"
 
     trigger = {
         is_mobilised = yes
@@ -816,7 +816,7 @@ country_event = {
     id = 50013
     title = "EVTNAME50013"
     desc = "EVTDESC50013"
-    #picture = "Celebration"
+    picture = "chinese_palace_event"
 
     is_triggered_only = yes
 
@@ -1018,80 +1018,80 @@ country_event = {
     }
 }
 
-# Pan-Nationalist
-country_event = {
-    title = "EVTNAME50014"
-    desc = "EVTDESC50014"
-    #picture = "Celebration"
-
-    id = 50014
-
-    trigger = {
-        war = no
-        has_country_flag = crown_from_the_gutter
-    }
-
-    mean_time_to_happen = {
-        months = 1
-    }
-
-    option = {                # Accept inheritance
-        name = "EVT50014OPTA"
-        clr_country_flag = crown_from_the_gutter
-        #all_core = { remove_core = THIS }
-        change_tag = culture
-        any_country = {
-            limit = {
-                war = no
-                NOT = { tag = THIS }
-                is_culture_group = THIS
-                is_greater_power = no
-                OR = {
-                    OR = {
-                        in_sphere = THIS
-                        sphere_owner = { is_sphere_leader_of = THIS }
-                        AND = {
-                            part_of_sphere = no
-                            relation = { who = THIS value = 50 }
-                        }
-                    }
-                }
-                num_of_cities = 1
-            }
-            country_event = 50013
-        }
-        prestige = -15
-        badboy = 10
-        ai_chance = {
-            factor = 5
-            modifier = {
-                factor = 5
-                government = princely_despotate
-            }
-            modifier = {
-                factor = 10
-                government = aristocratic_commonwealth
-            }
-        }
-    }
-
-    option = {
-        name = "EVT50014OPTB"
-        clr_country_flag = crown_from_the_gutter
-        prestige = 2
-        ai_chance = {
-            factor = 95
-            #modifier = {
-            #    factor = 1.5
-            #    government = absolute_monarchy
-            #}
-        }
-        any_pop = {
-            limit = { is_primary_culture = yes }
-            militancy = 1
-        }
-    }
-}
+# Pan-Nationalists have been removed from this mod
+#country_event = {
+#    title = "EVTNAME50014"
+#    desc = "EVTDESC50014"
+#    #picture = "Celebration"
+#
+#    id = 50014
+#
+#    trigger = {
+#        war = no
+#        has_country_flag = crown_from_the_gutter
+#    }
+#
+#    mean_time_to_happen = {
+#        months = 1
+#    }
+#
+#    option = {                # Accept inheritance
+#        name = "EVT50014OPTA"
+#        clr_country_flag = crown_from_the_gutter
+#        #all_core = { remove_core = THIS }
+#        change_tag = culture
+#        any_country = {
+#            limit = {
+#                war = no
+#                NOT = { tag = THIS }
+#                is_culture_group = THIS
+#                is_greater_power = no
+#                OR = {
+#                    OR = {
+#                        in_sphere = THIS
+#                        sphere_owner = { is_sphere_leader_of = THIS }
+#                        AND = {
+#                            part_of_sphere = no
+#                            relation = { who = THIS value = 50 }
+#                        }
+#                    }
+#                }
+#                num_of_cities = 1
+#            }
+#            country_event = 50013
+#        }
+#        prestige = -15
+#        badboy = 10
+#        ai_chance = {
+#            factor = 5
+#            modifier = {
+#                factor = 5
+#                government = princely_despotate
+#            }
+#            modifier = {
+#                factor = 10
+#                government = aristocratic_commonwealth
+#            }
+#        }
+#    }
+#
+#    option = {
+#        name = "EVT50014OPTB"
+#        clr_country_flag = crown_from_the_gutter
+#        prestige = 2
+#        ai_chance = {
+#            factor = 95
+#            #modifier = {
+#            #    factor = 1.5
+#            #    government = absolute_monarchy
+#            #}
+#        }
+#        any_pop = {
+#            limit = { is_primary_culture = yes }
+#            militancy = 1
+#        }
+#    }
+#}
 
 ##################################
 ### STACKING UPPER HOUSE RESET ###
@@ -1101,7 +1101,7 @@ country_event = {
 	id = 50015 
 	title = "EVTNAME50015"
 	desc = "EVTDESC50015"
-	#picture = "Socialism"
+	picture = "chinese_palace_event"
 	
 	is_triggered_only = yes
 
@@ -1119,7 +1119,7 @@ country_event = {
 	id = 50016 #GRANT REQUEST
 	title = "EVTNAME50016"
 	desc = "EVTDESC50016"
-	#picture = "Socialism"
+	picture = "the_eyes_of_a_mystic"
 	
 	is_triggered_only = yes
 
@@ -1340,7 +1340,7 @@ country_event = {
 	id = 50032
 	title = "EVTNAME50032"
 	desc = "EVTDESC50032"
-	#picture = "Outside_influences"
+	picture = "chinese_palace_event"
 
 	is_triggered_only = yes
 
@@ -1543,9 +1543,9 @@ province_event = {
 #	}
 #}
 
-#########################
-### MOJIFA PUNISHMENT ###
-#########################
+##########################
+### MOJIIFA PUNISHMENT ###
+##########################
 
 country_event = {
 	id = 50075
@@ -1584,7 +1584,7 @@ country_event = {
 	id = 50083
 	title = "EVTNAME50083"
 	desc = "EVTDESC50083"
-	#picture = "mojifa"
+	picture = "wapkam"
 	
 	fire_only_once = yes
 	
@@ -1646,7 +1646,7 @@ country_event = {
 	id = 50088
 	title = "EVTNAME50088"
 	desc = "EVTDESC50088"
-	#picture = "mojifa"
+	picture = "yoker_types"
 	
 	#fire_only_once = yes
 	
@@ -1671,9 +1671,9 @@ country_event = {
 }
 
 
-#################################
-### ISLAND RENAMING ########
-###########################
+#######################
+### ISLAND RENAMING ###
+#######################
 
 country_event = { #gashdzii 
 	id = 50089
@@ -3098,7 +3098,7 @@ country_event = {
 	id = 50151
 	title = "EVT50151NAME"
 	desc = "EVT50151DESC"
-	#picture = "something"
+	picture = "yoker_types"
 	
 	trigger = {
 		OR = {	
@@ -3476,7 +3476,7 @@ country_event = { #free yoker athisoroo
 	id = 50171
 	title = "EVT50171NAME"
 	desc = "EVT50171DESC"
-	#picture = "pashdzii"
+	picture = "yoker_types"
 
 	is_triggered_only = yes
 	
@@ -3531,11 +3531,11 @@ country_event = { #free yoker athisoroo
 
 }
 
-country_event = {
+country_event = { #Annex yoker state as veyethu after revolution
 	id = 50172
 	title = "EVT50172NAME"
 	desc = "EVT50172DESC"
-	#picture = "pashdzii"
+	picture = "yoker_types"
 
 	is_triggered_only = yes
 	
@@ -3591,6 +3591,7 @@ country_event = { #Origin site under tehuhrite control once again
 	id = 50211
 	title = "EVTNAME50211"
 	desc = "EVTDESC50211"
+	picture = "yauje"
 	
 	fire_only_once = yes
 	
@@ -3810,6 +3811,7 @@ country_event = {
 	id = 50244
 	title = "EVTNAME50244"
 	desc = "EVTDESC50244"
+	picture = "chinese_palace_event"
 	
 	trigger = {
 		legislative_system = tribal_assembly
@@ -3854,6 +3856,7 @@ country_event = {
 	id = 50245
 	title = "EVTNAME50245"
 	desc = "EVTDESC50245"
+	picture = "gashdzii_noble"
 	
 	trigger = {
 		NOT = { debt_law = serfdom }
@@ -4139,10 +4142,11 @@ country_event = {
 }
 
 
-country_event = { 
+country_event = { #successful abolition of serfdom
 	id = 50246
 	title = "EVTNAME50246"
 	desc = "EVTDESC50246"
+	picture = "yoker_types"
 	
 	trigger = {
 		NOT = { debt_law = serfdom }
@@ -4267,10 +4271,11 @@ country_event = {
 }
 
 
-country_event = { 
+country_event = { #revolution betrayed in veyethu
 	id = 50287
 	title = "EVTNAME50287"
 	desc = "EVTDESC50287"
+	picture = "statist_factory"
 	
 	trigger = {
 		tag = VUG
@@ -4496,6 +4501,7 @@ country_event = {
 	id = 50303
 	title = "EVTNAME50303"
 	desc = "EVTDESC50303"
+	picture = "gozomedes_great_army"
 	
 	is_triggered_only = yes
 
@@ -47798,7 +47804,7 @@ country_event = {
 	id = 50500
 	title = "EVTNAME50500"
 	desc = "EVTDESC50500"
-	picture = "a_meeting_of_officers"
+	picture = "gozomedes_great_army"
 	
 	trigger = {
 		is_greater_power = yes
@@ -50457,6 +50463,10 @@ country_event = {
 		clr_global_flag = bafozh_population_size
 	}
 }
+
+#####################
+### UYTOPHAT RAID ###
+#####################
 
 country_event = {
 	id = 50506

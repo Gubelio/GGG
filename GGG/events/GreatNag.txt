@@ -2,7 +2,7 @@ country_event = {
     id = 50062
     title = "EVT50062NAME"
     desc = "EVT50062DESC"
-    #picture = "Bandits"
+    picture = "central_plains2"
   
 	trigger = {
 		NOT = { has_global_flag = ended_paknag_banditry }

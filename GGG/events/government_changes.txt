@@ -7,7 +7,7 @@ country_event = {
 	id = 50008 
 	title = "EVTNAME50008"
 	desc = "EVTDESC50008"
-	#picture = "Socialism"
+	picture = "chinese_palace_event"
 	
 	trigger = {
 		civilized = yes
@@ -53,7 +53,7 @@ country_event = {
 	id = 50009
 	title = "EVTNAME50009"
 	desc = "EVTDESC50009"
-	#picture = "Socialism"
+	picture = "gashdzii_noble"
 	
 	trigger = {
 		civilized = yes
@@ -113,7 +113,7 @@ country_event = {
 	id = 50010 
 	title = "EVTNAME50010"
 	desc = "EVTDESC50010"
-	#picture = "Socialism"
+	picture = "chinese_palace_event"
 	
 	trigger = {
 		civilized = yes
@@ -161,6 +161,7 @@ country_event = {
 	id = 50298 
 	title = "EVTNAME50298"
 	desc = "EVTDESC50298"
+	picture = "yoker_types"
 	
 	trigger = {
 		civilized = yes
@@ -187,6 +188,7 @@ country_event = {
 	id = 50299 
 	title = "EVTNAME50299"
 	desc = "EVTDESC50299"
+	picture = "yoker_types"
 	
 	trigger = {
 		civilized = yes
@@ -213,6 +215,7 @@ country_event = {
 	id = 50300 
 	title = "EVTNAME50300"
 	desc = "EVTDESC50300"
+	picture = "discourse"
 	
 	trigger = {
 		civilized = yes
@@ -239,6 +242,7 @@ country_event = {
 	id = 50301 
 	title = "EVTNAME50301"
 	desc = "EVTDESC50301"
+	picture = "discourse"
 	
 	trigger = {
 		is_ideology_enabled = statist

@@ -24,7 +24,7 @@ country_event = {
     }
 
 	mean_time_to_happen = {
-        months = 1920 #~160 years
+        months = 1200 #~100 years ---- #1920 #~160 years
 		modifier = {
            factor = 0.9
 		   average_militancy = 5
@@ -1546,6 +1546,7 @@ country_event = {
 	id = 50188
 	title = "EVTNAME50188" #Troublesome Statist Unions
 	desc = "EVTDESC50188"
+	picture = "statist_factory"
 	
     trigger = {
 		NOT = { 
@@ -2053,6 +2054,7 @@ country_event = {
 	id = 50197
 	title = "EVTNAME50197" #Reactionary Landowning Cabal
 	desc = "EVTDESC50197"
+	picture = "gashdzii_noble"
 	
     trigger = {
 		civilized = yes
@@ -2334,6 +2336,7 @@ country_event = {
 	id = 50206
 	title = "EVTNAME50206" #Artisan's demands curtailing of local industries
 	desc = "EVTDESC50206"
+	picture = "yoker_types"
 	
     trigger = {
 		civilized = yes
