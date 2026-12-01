@@ -747,6 +747,14 @@ country_event = { #Occupy sithuchi desert 1
             factor = 0.3
             year = 1332
         }
+	
+		modifier = {
+            factor = 0.1
+            OR = {
+		413 = { empty = no }
+		406 = { empty = no }
+	    }
+        }
     }
 	
     trigger = {
@@ -778,6 +786,13 @@ country_event = { #Occupy sithuchi desert 2
 		modifier = {
             factor = 0.3
             year = 1332
+	    
+	    modifier = {
+            factor = 0.1
+            OR = {
+		413 = { empty = no }
+		402 = { empty = no }
+	    }
         }
     }
 	
@@ -811,6 +826,14 @@ country_event = { #Occupy sithuchi desert 3
             factor = 0.3
             year = 1332
         }
+	
+	modifier = {
+            factor = 0.1
+            OR = {
+		402 = { empty = no }
+		406 = { empty = no }
+	    }
+	
     }
 	
     trigger = {
