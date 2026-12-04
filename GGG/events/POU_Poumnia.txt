@@ -52,7 +52,7 @@ country_event = {
 	id = 50034
 	title = "EVTNAME50034" #Poumnian side of embracing shamush
 	desc = "EVTDESC50034"
-	#picture = "Outside_influences"
+	picture = "yoker_types"
 
 	is_triggered_only = yes
 
@@ -96,7 +96,7 @@ country_event = {
 	id = 50044
 	title = "EVTNAME50044" #Poumnian succeeds in quelling shamushi dissent
 	desc = "EVTDESC50044"
-	#picture = "Outside_influences"
+	picture = "POU_rev"
 
 	is_triggered_only = yes
 
@@ -117,7 +117,7 @@ country_event = {
     id = 50056 
     title = "EVTNAME50056" #Poumnia demands annexation
     desc = "EVTDESC50056"
-    #picture = "Socialism"
+    picture = "POU_imperial"
   
 	is_triggered_only = yes
 
@@ -150,6 +150,7 @@ country_event = {
 	id = 50208
 	title = "EVTNAME50208" #Vassalise Sog
     desc = "EVTDESC50208"
+     picture = "POU_generic"
 
 	trigger = {
 		tag = POU
@@ -201,6 +202,7 @@ country_event = {
 	id = 50209
 	title = "EVTNAME50209" #Vassalise Sog
     desc = "EVTDESC50209"
+     picture = "POU_imperial"
 	
 	is_triggered_only = yes
 
@@ -2431,7 +2433,7 @@ country_event = { #tribute event for pruunt
 	id = 50355
 	title = "EVTNAME50355"
 	desc = "EVTDESC50355"
-	#picture = "x"
+	picture = "POU_imperial"
 	
 	trigger = {
 		is_culture_group = peninsular_diwvo
@@ -2543,7 +2545,7 @@ country_event = { #tribute ships fall short
 	id = 50356
 	title = "EVTNAME50356"
 	desc = "EVTDESC50356"
-	#picture = "x"
+	picture = "yoker_types"
 
 	is_triggered_only = yes
 	
@@ -2587,7 +2589,7 @@ country_event = { #tribute arrives
 	id = 50357
 	title = "EVTNAME50357"
 	desc = "EVTDESC50357"
-	#picture = "x"
+	picture = "POU_imperial"
 
 	trigger = {
 		tag = POU

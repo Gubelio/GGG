@@ -2,6 +2,7 @@ country_event = {
 	id = 50451 
 	title = "EVTNAME50451" 
 	desc = "EVTDESC50451"
+	picture = "yoker_types"
 	
 	is_triggered_only = yes
 	
@@ -191,6 +192,7 @@ country_event = {
 	id = 50453 
 	title = "EVTNAME50453" 
 	desc = "EVTDESC50453"
+	picture = "statist_factory"
 	
 	is_triggered_only = yes
 	
@@ -344,6 +346,7 @@ country_event = {
 	id = 50455 
 	title = "EVTNAME50455" 
 	desc = "EVTDESC50455"
+	 picture = "yoker_types"
 	
 	is_triggered_only = yes
 	
@@ -437,6 +440,7 @@ country_event = {
 	id = 50456 
 	title = "EVTNAME50456" 
 	desc = "EVTDESC50456"
+	 picture = "gashdzii_noble"
 
 	is_triggered_only = yes
 	

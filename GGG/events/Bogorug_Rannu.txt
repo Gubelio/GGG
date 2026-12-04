@@ -3,7 +3,7 @@ country_event = { #Bogorug request to AI
 	id = 50226
 	title = "EVTNAME50226" 
 	desc = "EVTDESC50226"
-	#picture = "Outside_influences"
+	picture = "budo_city"
 	
 	immediate = {
 	ran_bog_info = { }
@@ -78,7 +78,7 @@ country_event = { #Rannu sends a rejection back
 	id = 50233
 	title = "EVTNAME50233" 
 	desc = "EVTDESC50233"
-	#picture = "Outside_influences"
+	picture = "chinese_palace_event"
 
 	is_triggered_only = yes
 
@@ -93,7 +93,7 @@ country_event = { #Rannu sends terms of agreement back
 	id = 50234
 	title = "EVTNAME50234" 
 	desc = "EVTDESC50234"
-	#picture = "Outside_influences"
+	picture = "budo_city"
 
 	
 
@@ -319,7 +319,7 @@ country_event = {  #Rannu receives offer of nothing from bogorug
 	id = 50228
 	title = "EVTNAME50228"
 	desc = "EVTDESC50228"
-	#picture = "Outside_influences"
+	picture = "budo_city"
 
 	is_triggered_only = yes
 
@@ -358,7 +358,7 @@ country_event = {  #Rannu receives offer of 500k from bogorug
 	id = 50230
 	title = "EVTNAME50230"
 	desc = "EVTDESC50230"
-	#picture = "Outside_influences"
+	picture = "budo_city"
 
 	is_triggered_only = yes
 
@@ -399,7 +399,7 @@ country_event = {  #Rannu receives offer of 850k from bogorug
 	id = 50231
 	title = "EVTNAME50231"
 	desc = "EVTDESC50231"
-	#picture = "Outside_influences"
+	picture = "budo_city"
 
 	is_triggered_only = yes
 
@@ -440,7 +440,7 @@ country_event = {  #Rannu receives offer of Yauje Valley from bogorug
 	id = 50232
 	title = "EVTNAME50232"
 	desc = "EVTDESC50232"
-	#picture = "Outside_influences"
+	picture = "yauje"
 
 	is_triggered_only = yes
 
@@ -488,7 +488,7 @@ country_event = { #Bogorug request to Player
 	id = 50227
 	title = "EVTNAME50227" 
 	desc = "EVTDESC50227"
-	#picture = "Outside_influences"
+	picture = "budo_city"
 	
 	immediate = {
 	ran_bog_info = { }
@@ -629,6 +629,7 @@ country_event = {
 	id = 50237
 	title = "EVTNAME50237" 
 	desc = "EVTDESC50237"
+	picture = "budo_city"
 	
 	
 	trigger = {
@@ -667,6 +668,7 @@ country_event = {
 	id = 50283
 	title = "EVTNAME50283" #remove uttobanhu accepted pops
     desc = "EVTDESC50283"
+    picture = "yoker_types"
 
 	trigger = {
 		tag = RAN
@@ -693,6 +695,7 @@ country_event = {
 	id = 50284
 	title = "EVTNAME50284" #readd uttobanhu accepted pops
     desc = "EVTDESC50284"
+    picture = "chinese_palace_event"
 
 	trigger = {
 		tag = RAN
@@ -722,6 +725,7 @@ country_event = {
 	id = 50285
 	title = "EVTNAME50285" #remove ngoghu accepted pops
     desc = "EVTDESC50285"
+       picture = "yoker_types"
 
 	trigger = {
 		tag = RAN
@@ -749,6 +753,7 @@ country_event = {
 	id = 50286
 	title = "EVTNAME50286" #readd ngoghu accepted pops
     desc = "EVTDESC50286"
+     picture = "chinese_palace_event"
 
 	trigger = {
 		tag = RAN

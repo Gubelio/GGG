@@ -140,7 +140,7 @@ country_event = {
 	id = 50501
 	title = "EVTNAME50501"
 	decs = "EVTDESC50501"
-	picture = "kovanwars"
+	picture = "statist_factory"
 	
 	is_triggered_only = yes
 	

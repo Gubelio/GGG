@@ -411,6 +411,7 @@ country_event = {
 	id = 50461
 	title = "EVTNAME50461" 
 	desc = "EVTDESC50461"
+	picture = "mojifa"
 	
 	is_triggered_only = yes
 	
@@ -741,6 +742,7 @@ country_event = {
 	 id = 50497 ## swamp_fish
 	title = "EVTNAME50497" 
 	desc = "EVTDESC50497"
+	#picture = "swamp_fish"
 	
 	trigger = {
 		1092 = {

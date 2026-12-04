@@ -76,7 +76,7 @@ country_event = {
 	id = 50189
 	title = "EVTNAME50189" #lib_land
     desc = "EVTDESC50189"
-	#picture = "POU_rev"
+	picture = "yoker_types"
 
 	is_triggered_only = yes
 	
@@ -149,6 +149,7 @@ country_event = {
 	id = 50190
 	title = "EVTNAME50190" 
     desc = "EVTDESC50190"
+     picture = "yoker_types"
 	
 	trigger = {
 		invention = aerial_bacteria_and_antiseptic_principle
@@ -180,6 +181,7 @@ country_event = {
 	id = 50191
 	title = "EVTNAME50191" 
     desc = "EVTDESC50191"
+    picture = "yoker_types"
 	
 	trigger = {
 		invention = x_rays
@@ -209,6 +211,7 @@ country_event = {
 	id = 50192
 	title = "EVTNAME50192" #end of smallholding
     desc = "EVTDESC50192"
+    picture = "yoker_types"
 	
 	trigger = {
 		AND = {

@@ -2,7 +2,7 @@ country_event = {
     id = 50054 
     title = "EVTNAME50054" #Mamatoukat has embraced us, Yamatoukat
     desc = "EVTDESC50054"
-    #picture = "Socialism"
+    picture = "yoker_types"
   
 	is_triggered_only = yes
 

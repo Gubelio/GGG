@@ -88,7 +88,7 @@ country_event = {
 
 country_event = { 
     id = 50069 
-    title = "EVT50069" #Treaty port of Niiz Jadhov
+    title = "EVT50069" #Treaty port of Niiz  kan
     desc = "EVTDESC50069"
 	picture = "niizkan"
 
@@ -120,7 +120,6 @@ province_event = {
     id = 50070 
     title = "EVT50070" #End of Treaty Port
     desc = "EVTDESC50070"
-	picture = "decline"
 
 
 	trigger = {
@@ -166,7 +165,6 @@ province_event = {
     id = 50071 
     title = "EVT50071" #Booming Port
     desc = "EVTDESC50071"
-	#picture = "decline"
 
 
 	trigger = {
@@ -345,7 +343,7 @@ country_event = {
     id = 50076 
     title = "EVTNAME50076" #Take Port Scheme
     desc = "EVTDESC50076"
-	#picture = "carryingtrade"
+   picture = "Jadhov"
 	
 	fire_only_once = yes
 	
@@ -510,7 +508,7 @@ country_event = {
 	 id = 50077 
     title = "EVTNAME50077" #Treaty Seizeure Response
     desc = "EVTDESC50077"
-	#picture = "carryingtrade"
+	picture = "Jadhov"
 	
 	is_triggered_only = yes
 	
@@ -697,7 +695,7 @@ country_event = {
 	 id = 50082 
     title = "EVTNAME50082" #We got the port!!
     desc = "EVTDESC50082"
-	#picture = "carryingtrade"
+	picture = "Jadhov"
 	
 	is_triggered_only = yes
 	
@@ -719,7 +717,7 @@ country_event = {
 	id = 50207 
     title = "EVTNAME50207" #Open Party in Power
     desc = "EVTDESC50207"
-	#picture = "carryingtrade"
+	picture = "gashdzii_noble"
 	
 	is_triggered_only = yes
 	

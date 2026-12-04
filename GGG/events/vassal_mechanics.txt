@@ -2,7 +2,7 @@ country_event = { #tribute event
 	id = 50358
 	title = "EVTNAME50358"
 	desc = "EVTDESC50358"
-	#picture = "x"
+	picture = "gozomedes_great_army"
 	
 	trigger = {
 		has_country_flag = tributary_country
@@ -100,7 +100,7 @@ country_event = { #tribute event
 	id = 50363
 	title = "EVTNAME50363"
 	desc = "EVTDESC50363"
-	#picture = "x"
+	picture = "gozomedes_great_army"
 	
 	trigger = {
 		has_country_flag = tributary_country
@@ -148,7 +148,7 @@ country_event = { #tribute arrives
 	id = 50359
 	title = "EVTNAME50359"
 	desc = "EVTDESC50359"
-	#picture = "x"
+	picture = "chinese_palace_event"
 
 	trigger = {
 		OR = {

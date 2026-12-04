@@ -7,7 +7,7 @@ country_event = {
     id = 50052 
     title = "EVTNAME50052" #Someone has torched the drupe!
     desc = "EVTDESC50052"
-    #picture = "Socialism"
+    picture = "raid_on_city"
   
 	is_triggered_only = yes
 
@@ -186,6 +186,7 @@ country_event = {
 	id = 50213
 	title = "EVTNAME50213"
 	desc = "EVTDESC50213"
+	picture = "carryingtrade"
 	
 	is_triggered_only = yes
 		
@@ -314,6 +315,7 @@ country_event = {
 	id = 50351
 	title = "EVTNAME50351"
 	desc = "EVTDESC50351"
+	picture = "yoker_types"
 	
 	is_triggered_only = yes
 	
@@ -336,6 +338,7 @@ country_event = {
 	id = 50352
 	title = "EVTNAME50352"
 	desc = "EVTDESC50352"
+	picture = "deadboys"
 	
 	is_triggered_only = yes
 	
