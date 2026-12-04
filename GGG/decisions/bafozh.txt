@@ -1,7 +1,7 @@
 political_decisions = {
 
 	call_the_muster_of_the_khrayians = {
-		#picture = "bafozhi_beastmen"
+		picture = "caravan"
 		potential = {
 			tag = KHR
 			civilized = no
@@ -35,6 +35,7 @@ political_decisions = {
 	
 	
 	annex_khraygirou = {
+		picture = "colonialorg"
 		potential = {
 			has_global_flag = krayland_gold
 			has_global_flag = scramble_for_bafozh
