@@ -2,7 +2,7 @@ country_event = {
 	id = 50498
 	title = "EVTNAME50498"
 	decs = "EVTDESC50498"
-	#picture =
+	picture = "kovanwars"
 	
 	trigger = {
 		NOT = {
@@ -60,7 +60,7 @@ country_event = {
 	id = 50499
 	title = "EVTNAME50499"
 	decs = "EVTDESC50499"
-	#picture =
+	picture = "kovanwars"
 	
 	trigger = {
 		has_country_flag = wrout_bridge_builder
@@ -140,7 +140,7 @@ country_event = {
 	id = 50501
 	title = "EVTNAME50501"
 	decs = "EVTDESC50501"
-	#picture =
+	picture = "kovanwars"
 	
 	is_triggered_only = yes
 	
@@ -168,7 +168,7 @@ country_event = {
 	id = 50502
 	title = "EVTNAME50502"
 	decs = "EVTDESC50502"
-	#picture =
+	picture = "kovanwars"
 	
 	is_triggered_only = yes
 	

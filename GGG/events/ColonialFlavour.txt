@@ -970,7 +970,7 @@ country_event = { #maps
 	id = 50193
 	title = "EVT50193NAME"
 	desc = "EVT50193DESC"
-	#picture = "bafozhi_swine"
+	picture = "carrying_trade"
 	
 	fire_only_once = yes
 	
@@ -1091,7 +1091,7 @@ country_event = { #unciv is mapped
 	id = 50194
 	title = "EVT50194NAME"
 	desc = "EVT50194DESC"
-	#picture = "bafozhi_swine"
+	picture = "carrying_trade"
 	
 	fire_only_once = yes
 	
@@ -1157,7 +1157,7 @@ country_event = { #zhakdnag requests autonomy
 	id = 50277
 	title = "EVTNAME50277"
 	desc = "EVTDESC50277"
-	#picture = "deadboys"
+	picture = "chinese_palace_event"
 	
 	fire_only_once = yes
 	
@@ -1218,7 +1218,7 @@ country_event = { #colonial competition trigger
 	id = 50474
 	title = "EVTNAME50474"
 	desc = "EVTDESC50474"
-	#picture = "deadboys"
+	picture = "carl_hasch_libyan_desert"
 	
 	
 	trigger = {
@@ -1373,7 +1373,7 @@ country_event = { #colonial competition trigger_reply
 	id = 50475
 	title = "EVTNAME50475"
 	desc = "EVTDESC50475"
-	#picture = "deadboys"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1429,7 +1429,7 @@ country_event = { #colonial competition reply_refused
 	id = 50476
 	title = "EVTNAME50476"
 	desc = "EVTDESC50476"
-	#picture = "deadboys"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1454,7 +1454,7 @@ country_event = { #colonial competition reply_agreed
 	id = 50478
 	title = "EVTNAME50478"
 	desc = "EVTDESC50478"
-	#picture = "deadboys"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1502,7 +1502,7 @@ country_event = { #colonial competition reply_negotiate
 	id = 50477
 	title = "EVTNAME50477"
 	desc = "EVTDESC50477"
-	#picture = "deadboys"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1789,7 +1789,7 @@ country_event = { #negotiations fall apart humiliated
 	id = 50479
 	title = "EVTNAME50479"
 	desc = "EVTDESC50479"
-	#picture = "deadboys"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1805,7 +1805,7 @@ country_event = { #negotiations fall apart triumphant
 	id = 50480
 	title = "EVTNAME50480"
 	desc = "EVTDESC50480"
-	#picture = "deadboys"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1838,7 +1838,7 @@ country_event = { #great lakes trigger
 	id = 50482
 	title = "EVTNAME50482"
 	desc = "EVTDESC50482"
-	#picture = "deadboys"
+	picture = "lake_maybe"
 	
 	fire_only_once = yes
 	
@@ -1911,7 +1911,7 @@ country_event = { #great lakes region demanded
 	id = 50483
 	title = "EVTNAME50483"
 	desc = "EVTDESC50483"
-	#picture = "deadboys"
+	picture = "lake_maybe"
 	
 	is_triggered_only = yes
 	
@@ -1992,7 +1992,7 @@ country_event = { #Great Lakes Rejected!
 	id = 50484
 	title = "EVTNAME50484"
 	desc = "EVTDESC50484"
-	#picture = "deadboys"
+	picture = "lake_maybe"
 	
 	is_triggered_only = yes
 	
@@ -2069,7 +2069,7 @@ country_event = { #Great Lakes Accepted
 	id = 50485
 	title = "EVTNAME50485"
 	desc = "EVTDESC50485"
-	#picture = "deadboys"
+	picture = "lake_maybe"
 	
 	is_triggered_only = yes
 	
@@ -2104,7 +2104,7 @@ country_event = { #colonial_comp_scramble_trigger
 	id = 50486
 	title = "EVTNAME50486"
 	desc = "EVTDESC50486"
-	#picture = "deadboys"
+	picture = "gozomedes_great_army"
 	
 	fire_only_once = yes
 	
@@ -2153,7 +2153,7 @@ country_event = { #the coast of charchland
 	id = 50493
 	title = "EVTNAME50493"
 	desc = "EVTDESC50493"
-	#picture = "deadboys"
+	picture = "kovancoast"
 	
 	fire_only_once = yes
 	

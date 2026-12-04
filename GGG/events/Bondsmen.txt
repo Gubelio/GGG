@@ -2,7 +2,7 @@ country_event = {
 	id = 50114 
 	title = "EVTNAME50114" 
 	desc = "EVTDESC50114"
-	#picture = "locust"
+	picture = "yoker_types"
 	
 	is_triggered_only = yes
 	

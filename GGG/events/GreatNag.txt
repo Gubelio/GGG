@@ -483,10 +483,11 @@ country_event = { #host_motkohnic_synod
 
 }
 
-country_event = {
+country_event = { #Motkohnic synod voting
 	id = 50200
     title = "EVT50200NAME"
     desc = "EVT50200DESC"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -654,10 +655,11 @@ country_event = {
 }
  
  
-country_event = {
+country_event = { #voting is done
 	id = 50203
 	title = "EVT50203NAME"
     desc = "EVT50203DESC"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -717,10 +719,11 @@ country_event = {
 
 }
  
-country_event = {
+country_event = { #AI Only
 	id = 50204
 	title = "EVT50203NAME"
     desc = "EVT50203DESC"
+
 	
 	is_triggered_only = yes
 	
@@ -777,10 +780,11 @@ country_event = {
 
 }
  
-country_event = {
+country_event = { #accept the results or not?
 	id = 50201
     title = "EVT50201NAME"
     desc = "EVT50201DESC"
+	picture = "discourse"
 	
 	is_triggered_only = yes
 	
@@ -1003,10 +1007,11 @@ country_event = {
 }
 
 
-country_event = {
+country_event = { #Invite old dynasty back in as freeyokers?
 	id = 50278
 	title = "EVTNAME50278"
     desc = "EVTDESC50278"
+	picture = "gashdzii_noble"
 	
 	fire_only_once = yes
 	
