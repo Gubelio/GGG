@@ -1,6 +1,7 @@
 political_decisions = {
 
 	embrace_the_yamatoukat = {
+		picture = "surgoian_knight"
 		potential = {
 			tag = MAM
 			NOT = { has_global_flag = embrace_the_yamatoukat }
@@ -41,6 +42,7 @@ political_decisions = {
 	}
 	
 	embrace_the_mamatoukat = {
+		picture = "surgoian_knight"
 		potential = {
 			tag = YAM
 			NOT = { has_global_flag = embrace_the_mamatoukat }
