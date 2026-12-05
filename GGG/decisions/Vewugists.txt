@@ -1,6 +1,7 @@
 political_decisions = {
 
 	torching_of_the_great_drupe = {
+		picture = "drupe"
 		potential = {
 			war_countries = {
 				owns = 221

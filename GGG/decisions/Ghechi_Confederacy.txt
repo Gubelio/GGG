@@ -1,7 +1,7 @@
 political_decisions = {
 
     the_ghan_gheecha_idea = {
-		#image = "great_warrior"
+		image = "form_turad_image"
         potential = {
             tag = GHE
 			NOT = { has_country_flag = the_ghan_gheecha_idea }
@@ -59,6 +59,7 @@ political_decisions = {
     }
 	
     liberate_the_anuvo = {
+	image = "form_turad_image"
         potential = {
             tag = GHE
 			has_country_flag = the_ghan_gheecha_idea

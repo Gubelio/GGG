@@ -742,7 +742,7 @@ country_event = {
 	 id = 50497 ## swamp_fish
 	title = "EVTNAME50497" 
 	desc = "EVTDESC50497"
-	#picture = "swamp_fish"
+	picture = "zhruvoi_swamp"
 	
 	trigger = {
 		1092 = {
