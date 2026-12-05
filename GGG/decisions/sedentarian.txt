@@ -1,7 +1,7 @@
 political_decisions = {
 
 	end_right_to_the_familiar = {
-		#picture = "carl_hasch_libyan_desert"
+		picture = "yoker_types"
 		potential = {
 			has_country_modifier = right_to_the_familiar
 		}

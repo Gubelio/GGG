@@ -1,6 +1,7 @@
 political_decisions = {
 
 annex_dhuknag = {
+	picture = "the_burning_coast"
         potential = {
             tag = TGN
 			#NOT = { exists = DKN } #can bring them in unwilling if need be

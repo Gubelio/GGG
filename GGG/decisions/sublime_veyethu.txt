@@ -1,7 +1,7 @@
 political_decisions = {
 
 	liberate_hahabi = {
-		#picture = "ivan_shishkin_countess_mordvinovas_wood"
+		picture = "yoker_types"
 		potential = {
 			tag = VUG
 			OR = {
@@ -24,7 +24,7 @@ political_decisions = {
 	}
 
 	liberate_thesathi = {
-		#picture = "ivan_shishkin_countess_mordvinovas_wood"
+		picture = "yoker_types"
 		potential = {
 			tag = VUG
 			OR = {
