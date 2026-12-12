@@ -66,6 +66,7 @@ country_event = {
 		has_country_flag = wrout_bridge_builder
 		NOT = {
 			has_country_modifier = wrout_bridge_construction
+			has_global_flag = wrout_bridge_finished
 		}
 	}
 	
@@ -78,6 +79,7 @@ country_event = {
 		name = "A marvel of modern engineering!"
 		prestige = 10
 		enable_canal = 1
+		set_global_flag = wrout_bridge_finished
 		
 		if = {
 			limit = {
