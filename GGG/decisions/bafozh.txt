@@ -39,10 +39,14 @@ political_decisions = {
 		potential = {
 			has_global_flag = krayland_gold
 			has_global_flag = scramble_for_bafozh
+			NOT = {
+				has_global_flag = khrayland_vas
+			}
 			exists = KHR
 			KHR = {
 				in_sphere = THIS
 				civilized = no
+				is_vassal = no
 			}
 		}
 		
@@ -56,6 +60,7 @@ political_decisions = {
 		
 		effect = {
 			inherit = KHR
+			set_global_flag = khrayland_vas
 		}
 		
 		
