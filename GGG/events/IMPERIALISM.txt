@@ -331,6 +331,7 @@ country_event = {
 	}
 	NOT = {
 		has_country_flag = mastered_the_desert
+
 	}
     }
     
@@ -400,6 +401,7 @@ country_event = {
     
     option = {
 	name = "this is a wise course of action."
+	set_country_flag = requested_recognition
 	 	
 
 	set_variable = {
