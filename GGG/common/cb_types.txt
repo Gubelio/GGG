@@ -1931,7 +1931,7 @@ scramble_for_bafozh_state = {
 			OR = {
 				is_greater_power = yes
 				AND = {
-					is_seconary_power = yes
+					is_secondary_power = yes
 					any_owned_province = {
 						continent = europe
 					}
@@ -1993,6 +1993,9 @@ scramble_for_bafozh_state = {
 			to = pro_military
 			value = 0.1
 		}
+	}
+	
+	
 	}
 }
 
@@ -2379,7 +2382,7 @@ scramble_for_bafozh_annex = {
 			OR = {
 				is_greater_power = yes
 				AND = {
-					is_seconary_power = yes
+					is_secondary_power = yes
 					any_owned_province = {
 						continent = europe
 					}
